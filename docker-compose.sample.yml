@@ -1,0 +1,17 @@
+services:
+  financial-management-app:
+    image: node:16.14
+    container_name: financial-management-app-container
+    working_dir: /home/node/app
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/home/node/app
+    command: sh -c "npm i && npm start"
+    environment:
+      - VITE_operationListUrl=
+      - VITE_provisionalOperationListUrl=
+      - VITE_projectListUrl=
+      - VITE_categoryListUrl=
+      - VITE_makeBudgetStatusCsvUrl=h
+      - VITE_metricsUrl=

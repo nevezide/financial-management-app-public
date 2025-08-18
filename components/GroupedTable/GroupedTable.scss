@@ -1,0 +1,108 @@
+.grouped-table-container {
+  --grouped-table-head-cell-color: var(--secondary-color);
+  --grouped-table-foot-cell-color: var(--secondary-color);
+  --grouped-table-head-cell-background-color: var(--terciary-color);
+  --grouped-table-foot-cell-background-color: var(--terciary-color);
+  --grouped-table-cell-border: var(--table-cell-border);
+  --grouped-row-odd-background-color: var(--default-background);
+  --grouped-row-even-background-color: var(--table-row-even-color);
+  --grouped-row-detail-odd-background-color: var(--default-background);
+  --grouped-row-detail-even-background-color: var(--table-row-even-color);
+}
+
+.grouped-table-container {
+  width: 100%;
+  overflow-x: scroll;
+
+  .grouped-table {
+    border-spacing: 0em;
+  }
+
+  .grouped-table-head {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+
+  .grouped-table-foot {
+    position: sticky;
+    bottom: 0;
+    z-index: 1;
+  }
+
+  .grouped-table-head-cell {
+    padding: 0.5em;
+    font-size: 1.25rem;
+    background-color: var(--grouped-table-head-cell-background-color);
+    color: var(--grouped-table-head-cell-color);
+  }
+
+  .grouped-table-foot-cell {
+    padding: 0.5em;
+    font-size: 1.25rem;
+    background-color: var(--grouped-table-foot-cell-background-color);
+    color: var(--grouped-table-foot-cell-color);
+  }
+
+  .grouped-table-data-cell,
+  .grouped-row-data-cell,
+  .grouped-detail-data-cell {
+    padding: 0.8em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 400px;
+  }
+
+  .grouped-row {
+    font-size: 0.8rem;
+    height: 2em;
+
+    &:nth-child(odd) {
+      background-color: var(--grouped-row-odd-background-color);
+    }
+    &:nth-child(even) {
+      background-color: var(--grouped-row-even-background-color);
+    }
+
+    &:nth-child(odd) .grouped-row-data-cell {
+      background-color: var(--grouped-row-odd-background-color);
+    }
+    &:nth-child(even) .grouped-row-data-cell {
+      background-color: var(--grouped-row-even-background-color);
+    }
+  }
+
+  .grouped-detail-row {
+    font-size: 0.8rem;
+    height: 2em;
+
+    &:nth-child(odd) {
+      background-color: var(--grouped-row-detail-odd-background-color);
+    }
+    &:nth-child(even) {
+      background-color: var(--grouped-row-detail-even-background-color);
+    }
+
+    &:nth-child(odd) .grouped-detail-data-cell {
+      background-color: var(--grouped-row-detail-odd-background-color);
+    }
+    &:nth-child(even) .grouped-detail-data-cell {
+      background-color: var(--grouped-row-detail-even-background-color);
+    }
+  }
+
+  .grouped-table-head-cell:first-of-type,
+  .grouped-row-data-cell:first-of-type,
+  .grouped-detail-data-cell:first-of-type,
+  .grouped-table-foot-cell:first-of-type {
+    position: sticky;
+    left: 0;
+  }
+  .grouped-table-head-cell,
+  .grouped-row-data-cell,
+  .grouped-detail-data-cell,
+  .grouped-table-foot-cell {
+    border-right: var(--grouped-table-cell-border);
+  }
+}

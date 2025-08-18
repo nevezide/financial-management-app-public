@@ -1,0 +1,17 @@
+.select-box {
+  font-size: 0.8em;
+  width: 100%;
+  cursor: pointer;
+  background-color: var(--default-background);
+  color: var(--default-color);
+
+  option {
+    background-color: var(--default-background);
+    color: var(--default-color);
+
+    &.level-0 {
+      font-size: 1.1em;
+      font-weight: bold;
+    }
+  }
+}

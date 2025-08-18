@@ -1,0 +1,66 @@
+.edit-table {
+  --edit-table-box-shadow: var(--box-shadow);
+  --edit-table-head-cell-color: var(--primary-color);
+  --edit-table-head-cell-background-color: var(--secondary-color);
+  --edit-table-row-changed-background-color: lightcoral;
+  --edit-table-row-odd-background-color: var(--default-background);
+  --edit-table-row-even-background-color: var(--table-row-even-color);
+  --edit-table-data-cell-positive-color: var(--positive-color);
+  --edit-table-data-cell-negative-color: var(--negative-color);
+}
+
+.edit-table {
+  box-shadow: var(--edit-table-box-shadow);
+  padding: 0.5em;
+  border-spacing: 0em;
+  width: 100%;
+
+  th {
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+    font-size: 1.25em;
+    background-color: var(--edit-table-head-cell-background-color);
+    color: var(--edit-table-head-cell-color);
+
+    &:first-of-type {
+      width: 1em;
+    }
+  }
+
+  td {
+    padding: 0.8em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 32em;
+
+    button {
+      padding: 0;
+      padding-left: 1em;
+      padding-right: 1em;
+    }
+  }
+
+  tr {
+    font-size: 0.8em;
+    height: 2em;
+    &:nth-child(odd) {
+      background-color: var(--edit-table-row-odd-background-color);
+    }
+    &:nth-child(even) {
+      background-color: var(--edit-table-row-even-background-color);
+    }
+    &.row-changed {
+      background-color: var(--edit-table-row-changed-background-color);
+    }
+  }
+
+  tr:not(.row-changed) {
+    td.positive {
+      color: var(--edit-table-data-cell-positive-color);
+    }
+    td.negative {
+      color: var(--edit-table-data-cell-negative-color);
+    }
+  }
+}

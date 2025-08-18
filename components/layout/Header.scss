@@ -1,0 +1,21 @@
+header {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background-color: var(--secondary-color);
+  box-shadow: var(--box-shadow);
+  z-index: 1;
+}
+
+header {
+  .logo {
+    padding: 1em;
+    opacity: 0.75;
+  }
+  h1 {
+    margin: 0em;
+    color: var(--primary-color);
+  }
+}

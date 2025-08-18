@@ -1,0 +1,29 @@
+.page-treasure {
+  padding: 1em;
+  background-color: var(--default-background);
+  margin-bottom: 2em;
+
+  .container {
+    box-shadow: var(--box-shadow);
+    padding: 0.5em;
+    display: flex;
+    max-height: 55em;
+  }
+
+  .control-bar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 1em;
+    box-shadow: var(--box-shadow);
+    background-color: var(--box-background-color);
+  
+    & > p {
+      margin: 1em;
+      height: 3em;
+      line-height: 3em;
+    }
+  }
+}

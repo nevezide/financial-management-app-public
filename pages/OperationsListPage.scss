@@ -1,0 +1,21 @@
+.page-operations-list {
+  padding: 1em;
+  background-color: var(--default-background);
+  margin-bottom: 2em;
+
+  .control-bar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    margin-bottom: 1em;
+    box-shadow: var(--box-shadow);
+    background-color: var(--box-background-color);
+  
+    & > * {
+      margin: 0.5em;
+      height: 3em;
+    }
+  }  
+}

@@ -1,0 +1,38 @@
+.page-metrics {
+  padding: 1em;
+  background-color: var(--default-background);
+  margin-bottom: 2em;
+
+  .control-bar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    margin-bottom: 1em;
+
+    & > :not(.current-solde) {
+      margin: 1em;
+      height: 3em;
+      line-height: 3em;
+    }
+  }
+
+  .current-solde {
+    display: inline-block;
+    padding: 1em;
+    background-color: var(--box-background-color);
+    box-shadow: var(--box-shadow);
+
+    span {
+      font-weight: bold;
+
+      &.positive {
+        color: var(--positive-color);
+      }
+      &.negative {
+        color: var(--negative-color);
+      }
+    }
+  }
+}

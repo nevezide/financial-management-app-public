@@ -1,0 +1,33 @@
+.simple-table {
+  --simple-table-background-color: rgba(0, 0, 0, 0.25);
+  --simple-table-row-odd-background-color: var(--default-background);
+  --simple-table-row-even-background-color: transparent;
+}
+
+.simple-table {
+  background-color: var(--simple-table-background-color);
+
+  .simple-table-data-cell {
+    max-width: 12em;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  .simple-table-row {
+    font-size: 0.8rem;
+    height: 2em;
+
+    &:nth-child(odd) .simple-table-data-cell {
+      background-color: var(--simple-table-row-odd-background-color);
+    }
+    &:nth-child(even) .simple-table-data-cell {
+      background-color: var(--simple-table-row-even-background-color);
+    }
+  }
+
+  .simple-table-action-button {
+    padding: 0px;
+    cursor: pointer;
+  }
+}

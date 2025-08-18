@@ -1,0 +1,62 @@
+
+/*************************************************************************************************************/
+/*                                                  VARIABLES                                                */
+/*************************************************************************************************************/
+:root {
+  --default-color: black;
+  --default-background: white;
+  --primary-color: rgb(255, 215, 0);
+  --secondary-color: rgb(4, 2, 68);
+  --terciary-color: rgb(200, 216, 230);
+  --box-background-color: rgb(240, 248, 255);
+  --box-shadow-color: rgba(4, 2, 68, 0.5);
+  --box-shadow: -2px 2px 8px var(--box-shadow-color);
+  --table-row-even-color: rgb(228, 242, 255);
+  --table-cell-border: 1px solid rgba(0, 0, 0, 0.1);
+  --positive-color: green;
+  --negative-color: red;
+}
+/* Dark mode styles */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --default-color: wheat;
+    --default-background: rgb(4, 2, 68);
+    --primary-color: wheat;
+    --secondary-color: rgb(2, 1, 34);
+    --terciary-color: rgb(200, 216, 230, 1);
+    --box-background-color: rgba(228, 242, 255, 0.2);
+    --box-shadow-color: wheat;
+    --box-shadow: -2px 2px 8px var(--box-shadow-color);
+    --table-row-even-color: rgb(4, 2, 120);
+    --table-cell-border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+/*************************************************************************************************************/
+/*                                                 GENERALITES                                               */
+/*************************************************************************************************************/
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--default-color);
+  background-color: var(--default-background);
+}
+
+code {
+  font-family: 'Courier New', monospace;
+}
+
+label {
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+
+input, button {
+  padding: 1em;
+}

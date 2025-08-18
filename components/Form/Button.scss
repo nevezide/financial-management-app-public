@@ -1,0 +1,44 @@
+.button {
+  --button-text-color: white;
+  --button-background-color: #13aa52;
+  --button-border: 1px solid #13aa52;
+  --button-border-radius: 4px;
+  --button-shadow: rgba(0, 0, 0, .5) 0 2px 4px 0;
+  --button-hover-text-color: white;
+  --button-hover-background-color: #13aa52;
+  --button-hover-border: 1px solid #13aa52;
+  --button-hover-shadow: rgba(0, 0, 0, .8) 0 3px 9px 0;
+}
+
+.button {
+  width: 100%;
+  color: var(--button-text-color);
+  background-color: var(--button-background-color);
+  border: var(--button-border);
+  border-radius: var(--button-border-radius);
+  box-shadow: var(--button-shadow);
+  box-sizing: border-box;
+  cursor: pointer;
+  outline: none;
+  outline: 0;
+  text-align: center;
+  transform: translateY(0);
+  transition: transform 150ms, box-shadow 150ms;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+
+  &:hover {
+    color: var(--button-hover-text-color);
+    background-color: var(--button-hover-background-color);
+    border: var(--button-hover-border);
+    box-shadow: var(--button-hover-shadow);
+    transform: translateY(-2px);
+  }
+}
+
+@media (min-width: 768px) {
+  .button-37 {
+    padding: 10px 30px;
+  }
+}
